@@ -2,10 +2,6 @@
 
 Collection of **PowerShell 7+** automation scripts for **Active Directory**, **DNS**, **Windows File Servers**, and **Action1** RMM management.
 
-If you find these scripts useful, feel free to support my work:
-
-[![Buy Me A Coffee](https://buymeacoffee.com)](https://buymeacoffee.com)
-
 ---
 
 ## 📂 Repository Contents
