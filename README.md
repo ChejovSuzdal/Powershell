@@ -16,9 +16,6 @@ If you find these scripts useful, feel free to support my work:
 * **`pws7_FS_server_free_space.ps1`**  
   Queries Windows servers from Active Directory to check available disk space and sends an email alert whenever any volume drops below **20% free space**.
 
-### `Action1/`
-* Custom scripts and automation tasks designed for deployment via **Action1 RMM** *(add a brief note here on what is inside the folder)*.
-
 ---
 
 ## 🛠️ Prerequisites
